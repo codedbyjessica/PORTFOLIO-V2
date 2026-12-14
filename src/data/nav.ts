@@ -1,22 +1,22 @@
 export const NAV_ITEMS = [
   {
     title: 'Home',
-    href: '#top',
+    href: '/#top',
   },
   {
     title: 'About',
-    href: '#about',
+    href: '/#about',
   },
   {
     title: 'Projects',
-    href: '#projects',
+    href: '/#projects',
   },
   {
     title: 'Skills',
-    href: '#skills',
+    href: '/#skills',
   },
   {
     title: 'Contact',
-    href: '#contact',
+    href: '/#contact',
   },
 ] as const;
